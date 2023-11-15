@@ -2,7 +2,7 @@
 
 # Inventory Interface
 
-We hebben we als groepsopdracht al onze huisstijl elementen verzameld (van de website van Funda) en het in de bijbehorende categorieën geplaatst. En dit vervolgens in Miro gezet.
+We hebben we als groepsopdracht al onze huisstijl elementen verzameld (van de website van Funda) en het in de bijbehorende categorieën geplaatst en dit vervolgens in Miro gezet.
 
 
 ## Link
