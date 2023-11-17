@@ -1,6 +1,8 @@
 # 1. Analyseren
 
-We hebben de opdracht doorgelezen en de taken verdeeld  
+We hebben de opdracht doorgelezen en de taken verdeeld 
+
+Mijn taak was om de logo en typografie pagina te maken
 ![WhatsApp Image 2023-11-15 at 12 50 08 PM](https://github.com/Akikosophia/look-and-feel-living-styleguide/assets/144008863/0da578e9-0e78-46ad-b9ab-13cf609d384e)
 
 # 2. Ontwerpen
@@ -23,6 +25,7 @@ https://akikosophia.github.io/look-and-feel-living-styleguide/
 # Issues
 
 https://github.com/Akikosophia/look-and-feel-living-styleguide/issues/7
+(Dit had ik eigenlijk al gedaan alleen we hadden wat moeite met het pushen van de website)
 
 Deze issues heb ik gekregen en gesloten
 
