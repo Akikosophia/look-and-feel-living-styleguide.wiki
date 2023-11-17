@@ -15,7 +15,7 @@ We hebben de opdracht doorgelezen en de taken verdeeld
 
 https://github.com/Akikosophia/look-and-feel-living-styleguide/issues
 
-# 5 Integreren
+# 5. Integreren
 
 Hier is de link van de url:
 https://akikosophia.github.io/look-and-feel-living-styleguide/
