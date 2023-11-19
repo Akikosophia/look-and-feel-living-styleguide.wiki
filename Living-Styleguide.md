@@ -1,6 +1,6 @@
 # 1. Analyseren
 
-We hebben de opdracht doorgelezen en de taken verdeeld 
+We hebben eerst de opdracht doorgelezen toen heb ik heb alles genoteerd wat we moesten laten zien en gekeken naar wat ik had als code en dit besproken en taken verdeeld onder het team
 
 Mijn taak was om de pagina's van de logo en typografie te maken
 ![WhatsApp Image 2023-11-15 at 12 50 08 PM](https://github.com/Akikosophia/look-and-feel-living-styleguide/assets/144008863/0da578e9-0e78-46ad-b9ab-13cf609d384e)
