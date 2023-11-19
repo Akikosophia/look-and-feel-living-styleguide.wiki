@@ -34,7 +34,7 @@ We hadden in mijn bestand gewerkt waardoor er wat conflicten waren tijdens het p
 
 # Reflectie
 
-In het begin was ik wel beetje zoekende hoe we dit precies moesten gaan uitvoeren. Ik had al een begin /opzet proberen te maken met Damian. De volgende dag hebben we dat uiteindelijk weer aangepast omdat het dan misschien wat onduidelijk was wie wat had gemaakt en dat we daarom beter onze eigen pagina's konden maken en ook zodat we qwa coderen niet elkaar in de weg stonden. Daarna konden we verder met het bouwen van de living style guide. 
+In het begin was ik wel beetje zoekende hoe we dit precies moesten gaan uitvoeren. Ik had al een begin /opzet proberen te maken met Damian. De volgende dag hebben we dat aangepast omdat het dan misschien wat onduidelijk was wie wat had gemaakt en dat we daarom beter onze eigen pagina's konden maken en ook zodat we qwa coderen niet elkaar in de weg stonden. Daarna konden we verder met het bouwen van de living style guide. 
 
 Ik vond de samen werking goed gaan iedereen dacht mee aan de opdracht. Het was meer even zoeken hoe we dit moesten aanpakken.
 
